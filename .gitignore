@@ -1,0 +1,6 @@
+node_modules/
+dist/
+marketing/
+demo/
+.DS_Store
+*.zip

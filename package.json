@@ -1,0 +1,22 @@
+{
+  "name": "bankxml-local",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "0-Byte Air-Gapped CAMT.053, MT940, OFX, QBO Bidirectional Converter & Balance Auditor",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 8789",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 8789",
+    "test": "vitest run",
+    "bench": "node bench/benchmark_5000tx.mjs"
+  },
+  "dependencies": {
+    "fflate": "^0.8.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.2",
+    "vite": "^7.1.5",
+    "vitest": "^3.2.4"
+  }
+}
