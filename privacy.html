@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'none'; img-src 'self' data:;"
+    />
+    <title>Privacy Policy — BankXML Local</title>
+    <style>
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+        max-width: 760px;
+        margin: 40px auto;
+        padding: 0 20px 60px;
+        line-height: 1.65;
+        color: #0f172a;
+        background: #f8fafc;
+      }
+      .card {
+        background: #fff;
+        border: 1px solid #dfe4ec;
+        border-radius: 14px;
+        padding: 28px 32px;
+        box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+      }
+      h1 { margin-top: 0; font-size: 24px; }
+      h2 { font-size: 17px; margin-top: 26px; border-bottom: 1px solid #e2e8f0; padding-bottom: 6px; }
+      .badge {
+        display: inline-block;
+        background: #ecfdf5;
+        color: #047857;
+        border: 1px solid #a7f3d0;
+        border-radius: 999px;
+        padding: 3px 10px;
+        font-size: 12px;
+        font-weight: 600;
+        margin-bottom: 12px;
+      }
+      code { background: #f1f5f9; padding: 2px 6px; border-radius: 4px; font-size: 13px; }
+      a { color: #0b63ce; }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="badge">Zero Data Collected · Zero Network Entitlement</div>
+      <h1>Privacy Policy — BankXML Local</h1>
+      <p><strong>Effective Date:</strong> December 22, 2026</p>
+
+      <h2>1. Summary (English)</h2>
+      <p>
+        <strong>BankXML Local</strong> (macOS App Store app and local browser demo) does
+        <strong>not</strong> collect, transmit, store, sell, or share any personal or financial data.
+      </p>
+      <ul>
+        <li><strong>Air-Gapped Processing:</strong> All bank statements (CAMT.053/052/054, PAIN.001, MT940/942, OFX, QBO, QFX, CSV, and .ZIP archives) are parsed strictly in local memory on your device.</li>
+        <li><strong>No Network Entitlement:</strong> The native macOS app runs inside the Apple App Sandbox without <code>com.apple.security.network.client</code>. The web demo enforces <code>CSP: connect-src 'none'</code>.</li>
+        <li><strong>No Analytics or Tracking:</strong> Zero SDKs, zero cookies, zero crash telemetry, zero ads, and zero cloud AI APIs.</li>
+        <li><strong>Local Configuration Only:</strong> Optional DATEV settings, local tagging rules, and CSV mapping profiles are stored solely inside your Mac's local Application Support folder.</li>
+        <li><strong>In-App Purchases:</strong> One-time Pro unlocks are processed directly by Apple via StoreKit 2. We never receive your payment details.</li>
+      </ul>
+
+      <h2>2. Zusammenfassung (Deutsch / DSGVO)</h2>
+      <p>
+        <strong>BankXML Local</strong> erhebt, überträgt oder speichert <strong>keinerlei personenbezogene oder finanzielle Daten</strong>.
+        Sämtliche Kontoauszüge werden ausschließlich lokal im Arbeitsspeicher Ihres Macs verarbeitet. Die macOS-App besitzt im
+        Apple App Sandbox keine Netzwerk-Berechtigung (<code>network.client</code>). Es gibt keine Tracker, keine Werbung,
+        kein Cloud-Upload und keine KI-APIs.
+      </p>
+
+      <h2>3. Support &amp; Contact</h2>
+      <p>
+        For support requests, bug reports (you can use the built-in <em>Copy Anonymized Structure</em> button to strip all names,
+        IBANs, and amounts), or privacy inquiries:
+        <a href="https://github.com/Melody4u/bankxml-local/issues">GitHub Issues (BankXML Local)</a>.
+      </p>
+      <p style="margin-top:24px;font-size:13px;color:#64748b;">
+        <a href="./">&larr; Back to BankXML Local Demo</a>
+      </p>
+    </div>
+  </body>
+</html>
